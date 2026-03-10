@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-mono: 'Roboto Mono', monospace;
+    --font-body: 'Source Sans 3', sans-serif;
+
+    --background: 150 22% 4%;
+    --foreground: 80 12% 90%;
+
+    --card: 160 12% 8%;
+    --card-foreground: 80 12% 90%;
+
+    --popover: 160 12% 8%;
+    --popover-foreground: 80 12% 90%;
+
+    --primary: 46 87% 66%;
+    --primary-foreground: 150 22% 4%;
+
+    --secondary: 160 12% 10%;
+    --secondary-foreground: 80 12% 90%;
+
+    --muted: 160 8% 14%;
+    --muted-foreground: 80 6% 55%;
+
+    --accent: 160 12% 10%;
+    --accent-foreground: 80 12% 90%;
+
+    --destructive: 6 64% 57%;
+    --destructive-foreground: 80 12% 90%;
+
+    --cyber: 211 88% 66%;
+
+    --border: 160 8% 18%;
+    --input: 160 8% 18%;
+    --ring: 46 87% 66%;
+
+    --radius: 0.25rem;
+
+    --sidebar-background: 160 12% 8%;
+    --sidebar-foreground: 80 12% 90%;
+    --sidebar-primary: 46 87% 66%;
+    --sidebar-primary-foreground: 150 22% 4%;
+    --sidebar-accent: 160 8% 14%;
+    --sidebar-accent-foreground: 80 12% 90%;
+    --sidebar-border: 160 8% 18%;
+    --sidebar-ring: 46 87% 66%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6, label, button, th {
+    font-family: var(--font-mono);
+  }
+}
+
+@keyframes heartbeat-pulse {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+.heartbeat-line {
+  animation: heartbeat-pulse 2s ease-in-out infinite;
+}
